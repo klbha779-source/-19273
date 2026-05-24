@@ -1,0 +1,6 @@
+{
+  "name": "قصاص PDF",
+  "description": "تطبيق لتفريق وقص صفحات ملفات الـ PDF وحفظها بسهولة وبسرعة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
